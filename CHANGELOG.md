@@ -4,7 +4,7 @@ Notable changes to the site, newest first. The version on each page is in `<meta
 
 ## 2026-12-12
 
-- Footer icons are now a golden, slightly translucent colour (`rgba(175, 132, 68, 0.85)`) with a very soft shadow, instead of bright blue (`#0099ff`). Same shapes, sizes and tap area. **To go back**, use commit `825d4cf` (site version `2026-11-22-d`), or in `style.css` set `--icon: #0099ff;` and delete the `filter` line under `.icon svg`.
+- Tried golden, translucent footer icons (commits `d50d024` to `7aa8566`) and took them out the same day. The site is back exactly as in commit `825d4cf`: thin blue icons, site version `2026-11-22-d`. The tried versions stay in the history if they are ever wanted again.
 
 ## 2026-11-28
 
