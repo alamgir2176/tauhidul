@@ -2,6 +2,10 @@
 
 Notable changes to the site, newest first. The version on each page is in `<meta name="site-version">`.
 
+## 2026-12-12
+
+- Footer icons are now a golden, slightly translucent colour (`rgba(175, 132, 68, 0.85)`) with a very soft shadow, instead of bright blue (`#0099ff`). Same shapes, sizes and tap area. **To go back**, use commit `825d4cf` (site version `2026-11-22-d`), or in `style.css` set `--icon: #0099ff;` and delete the `filter` line under `.icon svg`.
+
 ## 2026-11-28
 
 - LICENSE: the first paragraph no longer says the text and the photograph are Tauhidul's own work (the photo was taken by someone else, and the text was written with help). It now says they are about him and asks people to ask before copying. To go back, use commit `e4704e6`.
