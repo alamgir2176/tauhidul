@@ -410,6 +410,32 @@ a:focus-visible {
   fill: currentColor;
 }
 
+.jelly-quiet-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.jelly-quiet-link::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 2.25em;
+  height: 2.25em;
+}
+
+.jelly-quiet-img {
+  width: 1.5em;
+  height: 1.5em;
+  object-fit: contain;
+  opacity: 0.88;
+  filter: drop-shadow(0 0.06em 0.08em rgba(120, 85, 30, 0.18));
+}
+
 
 /* ==========================================
    COPYRIGHT
