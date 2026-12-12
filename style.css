@@ -329,7 +329,7 @@ a:focus-visible {
   align-items: center;
   justify-content: center;
 
-  gap: 0.65em;
+  gap: 0.5em;
 }
 
 
@@ -338,13 +338,13 @@ a:focus-visible {
   position: relative;
 
   display: flex;
-  flex: 0 0 1.55em;
+  flex: 0 0 1.65em;
 
   align-items: center;
   justify-content: center;
 
-  width: 1.55em;
-  height: 1.55em;
+  width: 1.65em;
+  height: 1.65em;
 
   margin: 0;
   padding: 0;
@@ -360,7 +360,7 @@ a:focus-visible {
 
 .icon:hover {
   color: var(--icon);
-  opacity: 0.84;
+  opacity: 0.85;
   transform: translateY(-0.04em);
 }
 
@@ -385,7 +385,7 @@ a:focus-visible {
   display: block;
 
   /* A very soft shadow, in em so it scales with the icon. Delete this line to remove it. */
-  filter: drop-shadow(0 0.08em 0.11em rgba(125, 84, 24, 0.22));
+  filter: drop-shadow(0 0.06em 0.08em rgba(120, 85, 30, 0.22));
 
   width: 100%;
   height: 100%;
@@ -393,29 +393,54 @@ a:focus-visible {
   margin: 0;
   padding: 0;
 
-  overflow: visible;
   transform: none;
+
+  fill: currentColor;
 }
 
 
-/* Translucent golden-amber glass / jelly icon layers */
-.icon .jelly-base,
-.icon .jelly-core,
-.icon .jelly-highlight,
-.icon .jelly-rim {
+/* The symbols are thin lines with square corners in the icon colour, with no box behind them. */
+.icon .cut {
   fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+}
+/* The dot of the "i" in the LinkedIn icon: a small filled circle. */
+.icon .dotfill {
+  fill: currentColor;
 }
 
-.icon .jelly-highlight {
-  stroke: rgba(255, 249, 228, 0.78);
-  pointer-events: none;
+.jelly-quiet-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
 }
 
-.icon .jelly-rim {
-  stroke: rgba(138, 86, 18, 0.34);
+.jelly-quiet-link::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 2.25em;
+  height: 2.25em;
+}
+
+.jelly-quiet-img {
+  display: block;
+  width: 1.55em;
+  height: 1.55em;
+  object-fit: contain;
+  opacity: 0.92;
+  filter: drop-shadow(0 0.05em 0.08em rgba(120, 85, 30, 0.16));
   pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
 }
 
 
