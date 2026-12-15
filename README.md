@@ -76,7 +76,7 @@ The footer is repeated in each page because there is no build step. If the site 
 - **More than that:** make one quiet index page (for example `/more`) in the `.list` style, and link only that from the home page. The home page stays the same however many pages there are.
 - **Icons are only for things everyone recognises:** home, LinkedIn, email and, at most, one more profile. Keep the row to four icons or fewer, and don't make icons for pages: nobody can guess what an icon for "Writing" means.
 
-The icons are thin lines with square corners in the same warm grey as the links (`--icon` in `style.css`; it was bright blue, `#0099ff`, until 2026-12-15), with no box behind them and only a small gap between them. The house is drawn in the same thin line as the envelope and the letters, and all three symbols are sized and centred the same way, so keep that if you change one:
+The icons are thin lines with square corners in the same dark colour as the text (`--icon` in `style.css`; it was bright blue until 2026-12-15, see "Footer icon colour" below), with no box behind them and only a small gap between them. The house is drawn in the same thin line as the envelope and the letters, and all three symbols are sized and centred the same way, so keep that if you change one:
 
 ```html
 <a class="icon" href="/" aria-label="Home">
@@ -85,6 +85,29 @@ The icons are thin lines with square corners in the same warm grey as the links 
   </svg>
 </a>
 ```
+
+## Footer icon colour
+
+The footer icons (home, LinkedIn, email) take their colour from one line in `style.css`, the `--icon` variable at the top. It is currently the text colour, `#1d1c1a`. They were bright blue (`#0099ff`) until 2026-12-15.
+
+**To bring the blue back**, change only that one line:
+
+```css
+--icon: #0099ff;
+```
+
+Then raise `site-version` in every page (for example to today's date with a new letter), run `python3 scripts/check-pages.py`, and publish. Nothing else needs to change: the shapes, sizes and tap area stay exactly the same. To go back to the whole page as it was with the blue icons, use commit `784342e` (site version `2026-11-22-d`).
+
+Colours tried so far, on the off-white background `#faf8f4` (contrast is a ratio; 3 or more is comfortable for icons, 4.5 for text):
+
+| Colour | Value | Contrast | Notes |
+|---|---|---|---|
+| Bright blue | `#0099ff` | 2.8 | The only colour on the page; light and thin. Accepted by the owner |
+| Text colour | `#1d1c1a` | 16.1 | Current. Clearest and calmest |
+| Link colour | `#57534c` | 7.2 | A softer warm grey; tried for a few minutes |
+| Caption grey | `#6f6a60` | 5.1 | Previewed only |
+
+Golden, translucent and "jelly" colours, and a bright honey-like finish, were previewed and tried on 2026-12-12; they were too faint or too heavy at icon size, so they were taken out again (the tried versions are in the git history).
 
 ## Photo
 
