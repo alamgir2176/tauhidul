@@ -4,7 +4,7 @@ Notable changes to the site, newest first. The version on each page is in `<meta
 
 ## 2026-12-15
 
-- Footer icons now use the text colour (`#1d1c1a`) instead of bright blue. (The link colour `#57534c` was tried for a few minutes first.) Same shapes and sizes. **To go back to blue**, in `style.css` set `--icon: #0099ff;` (one line), or use commit `784342e` (site version `2026-11-22-d`). The steps are also in the README, "Footer icon colour".
+- Tried the text colour (`#1d1c1a`) and the link colour (`#57534c`) for the footer icons, and went back to bright blue (`#0099ff`) the same day. Same shapes and sizes throughout. The colours tried are listed in the README, "Footer icon colour".
 
 ## 2026-12-12
 
