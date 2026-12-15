@@ -13,7 +13,7 @@
   --rule: #c8c2b6;
   --hair: #e6e1d6;
   --mark: #2b2a27;
-  --icon: #0099ff;
+  --icon: #1d1c1a; /* same as the text colour. To go back to blue: #0099ff */
 
   --max: 1100px;
 

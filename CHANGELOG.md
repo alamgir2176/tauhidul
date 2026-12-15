@@ -2,6 +2,10 @@
 
 Notable changes to the site, newest first. The version on each page is in `<meta name="site-version">`.
 
+## 2026-12-15
+
+- Footer icons now use the text colour (`#1d1c1a`) instead of bright blue. Same shapes and sizes. **To go back to blue**, in `style.css` set `--icon: #0099ff;` (one line), or use commit `784342e` (site version `2026-11-22-d`).
+
 ## 2026-12-12
 
 - Tried golden, translucent footer icons (commits `d50d024` to `7aa8566`) and took them out the same day. The site is back exactly as in commit `825d4cf`: thin blue icons, site version `2026-11-22-d`. The tried versions stay in the history if they are ever wanted again.
